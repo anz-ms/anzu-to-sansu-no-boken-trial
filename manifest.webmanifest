@@ -1,0 +1,23 @@
+{
+  "name": "あんずと算数の冒険 〜2年編〜【無料体験版】",
+  "short_name": "算数2年編",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#151c1b",
+  "theme_color": "#151c1b",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
